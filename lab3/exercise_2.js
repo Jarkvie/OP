@@ -7,6 +7,6 @@ function generateKey(length, possible){
     key += possible[Math.floor(Math.random() * line)];
   }
   return key;
-};
+}
 
 console.log(generateKey(50,"chatacterabccknfsfnsdf"))
